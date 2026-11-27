@@ -1,4 +1,14 @@
+# Dependencies & runtime
 node_modules/
+*.log
+
+# Secrets & environment
 .env
-*.pyc
-__pycache__/
+.env.local
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+
+# Local scratch workspace (excluded from GitHub)
+.scratch/
