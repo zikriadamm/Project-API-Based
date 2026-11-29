@@ -8,7 +8,7 @@ info:
     integrasi Public API (ExchangeRate-API & Open-Meteo dengan cache fallback), endpoint legasi `/v1/expenses` berheader RFC 8594 (`Sunset`, `Deprecation`, `Link`), serta GraphQL (`POST /graphql`).
   contact:
     name: Kelompok 2 TIC - FT Universitas Tadulako
-    url: https://github.com/zikriadamm/PROJEK-BASED-2-API-new
+    url: https://github.com/zikriadamm/Project-API-Based
 
 servers:
   - url: http://localhost:3000
