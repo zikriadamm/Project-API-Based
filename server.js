@@ -181,6 +181,13 @@ const server = http.createServer(async (req, res) => {
       if (!body || typeof body.query !== 'string' || !body.query.trim()) {
         return kirimError(res, 400, 'Body request GraphQL wajib memuat properti string "query".');
       }
+      if (
+        body.variables !== undefined &&
+        body.variables !== null &&
+        (typeof body.variables !== 'object' || Array.isArray(body.variables))
+      ) {
+        return kirimError(res, 400, 'Properti "variables" GraphQL harus berupa objek JSON atau null.');
+      }
 
       const tokenStr = modules.security.extractBearerToken(req);
       let userContext = null;
