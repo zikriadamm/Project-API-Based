@@ -15,7 +15,7 @@ Server dibangun memakai modul bawaan Node.js (`node:http`) tanpa framework web, 
 | Public API Eksternal | ExchangeRate-API (konversi kurs ke IDR) dan Open-Meteo (cuaca lokasi) dengan cache 5 menit & fallback offline |
 | Web Dashboard | HTML5, CSS3, Vanilla JavaScript (`public/`), GSAP `3.12.7` (CDN), Google Fonts (`Plus Jakarta Sans`, `Instrument Serif`) |
 | Client CLI | Node.js `readline/promises` & `fetch` bawaan (`client.js`) |
-| Dokumentasi & Testing | OpenAPI 3.0.3 (`openapi.yaml`), Postman Collection Runner (`postman/`), `node --test` (43 test case) |
+| Dokumentasi & Testing | OpenAPI 3.0.3 (`openapi.yaml`), Postman Collection Runner (`postman/`), `node --test` (46 test case) |
 
 ## Prasyarat
 
@@ -208,7 +208,7 @@ Buka `openapi.yaml` di https://editor.swagger.io/ atau gunakan URL mentah dari r
 npm test
 ```
 
-Perintah ini menjalankan seluruh suite pengujian bawaan `node --test` (43 test case mencakup autentikasi, RBAC, Public API fallback, REST v1, REST v2, konkurensi simpan JSON, GraphQL, Web Dashboard, OpenAPI, Postman, dan CLI).
+Perintah ini menjalankan seluruh suite pengujian bawaan `node --test` (46 test case mencakup autentikasi, RBAC, rate limit login, Public API fallback, REST v1, REST v2, konkurensi simpan JSON, GraphQL, Web Dashboard, OpenAPI, Postman, dan CLI).
 
 ## Struktur Proyek
 
